@@ -109,7 +109,8 @@ library(arm) # pour utiliser la fonction invlogit()
 #    presque identiques. Comparez maintenant ClassCrew et Class3rd dans
 #    mod2. Qu'est-ce qui a changé, et pourquoi?
 
-# HACK: Utilisez count(Class, Sex).
+# HACK: Calculez la proportion de survivants et le nombre de passagers
+#       pour chaque combinaison de Class et de Sex.
 
 
 # Q: 17. Interprétez les coefficients de Sex et de Age dans mod2. Que
