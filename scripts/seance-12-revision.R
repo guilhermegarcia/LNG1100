@@ -32,7 +32,6 @@ library(arm) # pour utiliser la fonction invlogit()
 # Q: 4. Faut-il aussi transformer Survived en facteur? Pourquoi?
 
 
-
 # ---------------------------------------------------------------
 # PARTIE 2 : Visualiser une réponse binaire (0/1)
 # ---------------------------------------------------------------
@@ -53,7 +52,6 @@ library(arm) # pour utiliser la fonction invlogit()
 
 # Q: 8. Calculez la proportion de survivants pour chaque classe avec
 #    summarize(). Gardez ces valeurs : on les retrouvera dans le modèle.
-
 
 
 # ---------------------------------------------------------------
@@ -90,7 +88,6 @@ library(arm) # pour utiliser la fonction invlogit()
 
 # Q: 14. Les probabilités prévues pour chaque classe changent-elles
 #    avec la nouvelle référence? Pourquoi?
-
 
 
 # ---------------------------------------------------------------
@@ -142,11 +139,9 @@ library(arm) # pour utiliser la fonction invlogit()
 #    repose sur des données?
 
 
-
 # ---------------------------------------------------------------
 # PARTIE 5 : Rapporter les résultats
 # ---------------------------------------------------------------
 
 # Q: 21. Rédigez une phrase qui rapporte l'effet de Sex dans mod2
 #    (estimation, valeur p, interprétation), comme dans les diapos.
-
